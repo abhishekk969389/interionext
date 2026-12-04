@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Navbar from "./components/navbar";
 import Banner from "./components/banner";
 import About from "./components/about";

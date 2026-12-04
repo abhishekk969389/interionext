@@ -3,24 +3,20 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FaPlay } from "react-icons/fa6";
-import { HiX } from "react-icons/hi";
-
-const slides = [
-  "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1920&q=80",
-  "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1920&q=80",
-  "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1920&q=80",
-];
-
-// Interior design home tour (YouTube video id) - isko apni video ke id se replace kar sakte ho
-const VIDEO_ID = "eWzxY9VDoxg";
-
-const SLIDE_MS = 5000;
-const TRANSITION_MS = 1000;
+import { site } from "@/data/index";
+import type { InterioNestBannerData } from "@/data/index";
+import { motion } from "framer-motion";
+import { getIcon } from "./ui/icons";
+import { FadeIn } from "./ui/motion";
 
 export default function Banner() {
+  const data: InterioNestBannerData = site.banner;
+  const slides = data?.slides ?? [];
+  const slideMs = data?.slideIntervalMs ?? 5000;
+  const transitionMs = data?.transitionMs ?? 1000;
+
   // Last me first slide ka clone, taki loop smooth lage (jump na dikhe)
-  const track = [...slides, slides[0]];
+  const track = slides.length > 0 ? [...slides, slides[0]] : [];
   const [index, setIndex] = useState(0);
   const [animate, setAnimate] = useState(true);
   const [videoOpen, setVideoOpen] = useState(false);
@@ -28,25 +24,25 @@ export default function Banner() {
 
   // Auto slide
   useEffect(() => {
-    if (videoOpen) return;
+    if (videoOpen || slides.length === 0) return;
     timer.current = setInterval(() => {
       setAnimate(true);
       setIndex((i) => i + 1);
-    }, SLIDE_MS);
+    }, slideMs);
     return () => {
       if (timer.current) clearInterval(timer.current);
     };
-  }, [videoOpen]);
+  }, [videoOpen, slides.length, slideMs]);
 
   // Clone slide pe pahunchne ke baad bina animation ke pehli slide pe reset
   useEffect(() => {
-    if (index !== slides.length) return;
+    if (index !== slides.length || slides.length === 0) return;
     const t = setTimeout(() => {
       setAnimate(false);
       setIndex(0);
-    }, TRANSITION_MS);
+    }, transitionMs);
     return () => clearTimeout(t);
-  }, [index]);
+  }, [index, slides.length, transitionMs]);
 
   // Modal: Esc se close + body scroll lock
   useEffect(() => {
@@ -60,6 +56,11 @@ export default function Banner() {
     };
   }, [videoOpen]);
 
+  if (!data) return null;
+
+  const PlayIcon = getIcon("FaPlay");
+  const CloseIcon = getIcon("HiX");
+
   return (
     <section className="relative h-[560px] w-full overflow-hidden bg-neutral-900 sm:h-[640px] lg:h-[100vh] lg:max-h-[760px] lg:min-h-[620px]">
       {/* Sliding images */}
@@ -67,14 +68,14 @@ export default function Banner() {
         className={`flex h-full ${animate ? "transition-transform ease-in-out" : ""}`}
         style={{
           transform: `translateX(-${index * 100}%)`,
-          transitionDuration: `${TRANSITION_MS}ms`,
+          transitionDuration: `${transitionMs}ms`,
         }}
       >
-        {track.map((src, i) => (
+        {track.map((slide, i) => (
           <div key={i} className="relative h-full w-full shrink-0">
             <Image
-              src={src}
-              alt="Interior design project"
+              src={slide.src}
+              alt={slide.alt}
               fill
               priority={i === 0}
               sizes="100vw"
@@ -90,29 +91,42 @@ export default function Banner() {
       {/* Content */}
       <div className="absolute inset-0 z-10 flex items-center">
         <div className="mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-10 xl:px-6">
-          <h1 className="font-heading text-4xl font-semibold uppercase leading-[1.15] tracking-wide text-white sm:text-5xl lg:text-6xl xl:text-[68px]">
-            Innovative Ideas
-            <br />
-            Stylish Designs
-          </h1>
+          <FadeIn immediate delay={0.1}>
+            <h1 className="font-heading text-4xl font-semibold uppercase leading-[1.15] tracking-wide text-white sm:text-5xl lg:text-6xl xl:text-[68px]">
+              {data.titleLines.map((line, i) => (
+                <span key={i}>
+                  {i > 0 && <br />}
+                  {line}
+                </span>
+              ))}
+            </h1>
+          </FadeIn>
 
-          <Link
-            href="#projects"
-            className="mt-10 inline-block border border-white px-10 py-4 font-body text-[13px] font-medium uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-black"
-          >
-            View Project
-          </Link>
+          <FadeIn immediate delay={0.25}>
+            <Link
+              href={data.ctaHref}
+              className="mt-10 inline-block border border-white px-10 py-4 font-body text-[13px] font-medium uppercase tracking-[0.15em] text-white transition-colors hover:bg-white hover:text-black"
+            >
+              {data.ctaLabel}
+            </Link>
+          </FadeIn>
         </div>
       </div>
 
       {/* Play button */}
       <button
         type="button"
-        aria-label="Play video"
+        aria-label={data.playLabel}
         onClick={() => setVideoOpen(true)}
-        className="absolute bottom-16 right-6 z-20 flex h-[70px] w-[70px] items-center justify-center rounded-full bg-black text-white shadow-[0_0_0_8px_rgba(255,255,255,0.3)] transition-transform hover:scale-110 sm:h-20 sm:w-20 md:bottom-auto md:right-auto md:left-[73%] md:top-[52%] md:-translate-x-1/2 md:-translate-y-1/2 md:hover:scale-110"
+        className="absolute bottom-16 right-6 z-20 flex h-[70px] w-[70px] cursor-pointer items-center justify-center rounded-full bg-black text-white shadow-[0_0_0_8px_rgba(255,255,255,0.3)] transition-transform hover:scale-110 sm:h-20 sm:w-20 md:bottom-auto md:right-auto md:left-[73%] md:top-[52%] md:-translate-x-1/2 md:-translate-y-1/2 md:hover:scale-110"
       >
-        <FaPlay className="ml-1 text-2xl" />
+        <motion.span
+          aria-hidden="true"
+          animate={{ scale: [1, 1.35, 1], opacity: [0.55, 0.15, 0.55] }}
+          transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+          className="pointer-events-none absolute inset-0 rounded-full border-4 border-white/60"
+        />
+        <PlayIcon className="relative z-10 ml-1 text-2xl" />
       </button>
 
       {/* Video modal */}
@@ -129,7 +143,7 @@ export default function Banner() {
             onClick={() => setVideoOpen(false)}
             className="absolute right-4 top-4 text-4xl text-white sm:right-8 sm:top-8"
           >
-            <HiX />
+            <CloseIcon />
           </button>
 
           <div
@@ -138,8 +152,8 @@ export default function Banner() {
           >
             <iframe
               className="h-full w-full"
-              src={`https://www.youtube.com/embed/${VIDEO_ID}?autoplay=1&rel=0`}
-              title="Interior design video"
+              src={`https://www.youtube.com/embed/${data.videoId}?autoplay=1&rel=0`}
+              title={data.videoTitle}
               allow="autoplay; encrypted-media; picture-in-picture"
               allowFullScreen
             />

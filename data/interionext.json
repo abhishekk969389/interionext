@@ -1,0 +1,689 @@
+{
+  "InterioNest": {
+    "templateComponents": [
+      "template-1"
+    ],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "InterioNestBrand1": {
+            "name": "InterioNest",
+            "tagline": "Interior / Architecture",
+            "logo": {
+              "src": "/logo.png",
+              "alt": "InterioNest"
+            },
+            "siteTitle": "InterioNest | Interior Design & Architecture",
+            "siteDescription": "InterioNest is an interior design and architecture studio creating thoughtful residential and commercial spaces."
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "InterioNestHeader1": {
+            "logo": {
+              "src": "/logo.png",
+              "alt": "J Design Studio - Interior / Architecture"
+            },
+            "navItems": [
+              {
+                "id": "about",
+                "label": "About",
+                "href": "#about"
+              },
+              {
+                "id": "services",
+                "label": "Services",
+                "href": "#services"
+              },
+              {
+                "id": "projects",
+                "label": "Projects",
+                "href": "#projects"
+              },
+              {
+                "id": "teams",
+                "label": "Teams",
+                "href": "#team"
+              },
+              {
+                "id": "contact",
+                "label": "Contact",
+                "href": "#contact"
+              }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "InterioNestBanner1": {
+            "slides": [
+              {
+                "src": "/ban3.jpg",
+                "alt": "Interior design project"
+              },
+              {
+                "src": "/ban4.jpg",
+                "alt": "Interior design project"
+              },
+              {
+                "src": "/ban5.jpg",
+                "alt": "Interior design project"
+              }
+            ],
+            "titleLines": [
+              "Innovative Ideas",
+              "Stylish Designs"
+            ],
+            "ctaLabel": "View Project",
+            "ctaHref": "#projects",
+            "videoId": "eWzxY9VDoxg",
+            "videoTitle": "Interior design video",
+            "slideIntervalMs": 5000,
+            "transitionMs": 1000,
+            "playLabel": "Play video"
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "InterioNestAbout1": {
+            "images": {
+              "main": {
+                "src": "/img4.jpg",
+                "alt": "Bright living room designed by InterioNest"
+              },
+              "small": {
+                "src": "/img5.jpg",
+                "alt": "Modern kitchen interior detail"
+              }
+            },
+            "badge": {
+              "value": "12+",
+              "labelLines": [
+                "Years of",
+                "design"
+              ]
+            },
+            "titleLines": [
+              "We design homes",
+              "you love coming back to"
+            ],
+            "description": "InterioNest is an interior design and architecture studio that turns ideas into living spaces. We listen first, plan carefully, and build with craftsmen we trust, so the final home feels like you, not like a catalogue.",
+            "features": [
+              {
+                "id": "space-planning",
+                "icon": "LuRuler",
+                "title": "Space Planning",
+                "text": "Smart layouts that make every square foot work for how you live."
+              },
+              {
+                "id": "custom-interiors",
+                "icon": "LuSofa",
+                "title": "Custom Interiors",
+                "text": "Furniture, lighting and finishes chosen to match your taste and budget."
+              },
+              {
+                "id": "turnkey-execution",
+                "icon": "LuHammer",
+                "title": "Turnkey Execution",
+                "text": "Our own team handles civil, carpentry and décor, start to finish."
+              },
+              {
+                "id": "transparent-process",
+                "icon": "LuHeartHandshake",
+                "title": "Transparent Process",
+                "text": "Clear timelines, fixed quotes and regular updates at every stage."
+              }
+            ],
+            "stats": [
+              {
+                "id": "experience",
+                "value": "12+",
+                "label": "Years of experience"
+              },
+              {
+                "id": "homes",
+                "value": "350+",
+                "label": "Homes completed"
+              },
+              {
+                "id": "clients",
+                "value": "98%",
+                "label": "Happy clients"
+              },
+              {
+                "id": "interiors",
+                "value": "150+",
+                "label": "Interior completed"
+              }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "InterioNestServices1": {
+            "titleLines": [
+              "Our interior",
+              "design services"
+            ],
+            "description": "From a single room to a complete building, we plan, design and deliver spaces that work as well as they look.",
+            "prevLabel": "Previous services",
+            "nextLabel": "Next services",
+            "services": [
+              {
+                "id": "residential-interior",
+                "icon": "PiHouseLine",
+                "title": "Residential Interior Design",
+                "text": "Your home should reflect your personality, lifestyle and everyday needs. Our residential interior design services focus on creating comfortable, organised and visually appealing living spaces...",
+                "image": {
+                  "src": "/img6.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "commercial-interior",
+                "icon": "PiBuildings",
+                "title": "Commercial Interior Design",
+                "text": "A well-designed commercial space can improve functionality, create a positive impression and support your business activities. InterioNest provides commercial interior design solutions...",
+                "image": {
+                  "src": "/img7.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "modular-kitchen",
+                "icon": "PiCookingPot",
+                "title": "Modular Kitchen & Wardrobes",
+                "text": "Kitchens and storage work hardest in a home. We design modular kitchens and wardrobes that are practical to use, easy to maintain and finished with durable, good-looking materials...",
+                "image": {
+                  "src": "/img8.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "architecture-planning",
+                "icon": "PiPencilRuler",
+                "title": "Architecture & Planning",
+                "text": "Good interiors begin with good planning. From layout changes to complete building plans, our architecture services shape spaces that are functional, well lit and built to last...",
+                "image": {
+                  "src": "/img9.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "home-renovation",
+                "icon": "PiPaintRoller",
+                "title": "Home Renovation",
+                "text": "Tired of a space that no longer fits you? We refresh and remodel existing homes with new layouts, finishes and lighting, while keeping the work clean, on time and on budget...",
+                "image": {
+                  "src": "/img10.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "luxury-villa",
+                "icon": "PiArmchair",
+                "title": "Luxury Villa Interiors",
+                "text": "Large homes deserve a single, connected design story. We plan every room, material and detail of villas so the whole house feels refined, warm and effortlessly cohesive...",
+                "image": {
+                  "src": "/img11.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "retail-showroom",
+                "icon": "PiStorefront",
+                "title": "Retail & Showroom Design",
+                "text": "Your store is your brand in three dimensions. We design retail spaces and showrooms that guide customers naturally, show your products well and are simple to maintain...",
+                "image": {
+                  "src": "/img12.jpg",
+                  "alt": ""
+                }
+              },
+              {
+                "id": "bedroom-living",
+                "icon": "PiBed",
+                "title": "Bedroom & Living Spaces",
+                "text": "The rooms you use every day should feel calm and complete. We design bedrooms and living areas with the right storage, soft lighting and furniture that suits your routine...",
+                "image": {
+                  "src": "/img1.jpg",
+                  "alt": ""
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Projects": {
+        "variants": {
+          "InterioNestProjects1": {
+            "watermark": "Projects",
+            "title": "Interior design projects",
+            "paragraphs": [
+              "Every project has its own requirements, design direction and challenges. At InterioNest, we focus on understanding your needs before developing a suitable design approach.",
+              "Explore our portfolio to see how we approach different residential, commercial and hospitality interiors, from thoughtful layouts to carefully selected finishes."
+            ],
+            "filters": [
+              "All",
+              "Commercial",
+              "E-Design",
+              "Residential"
+            ],
+            "projects": [
+              {
+                "id": "aurora-residence",
+                "title": "Aurora Residence",
+                "category": "Residential",
+                "ratio": "aspect-[4/3]",
+                "image": {
+                  "src": "/img2.jpg",
+                  "alt": "Aurora Residence - Residential interior"
+                }
+              },
+              {
+                "id": "lumen-workspace",
+                "title": "Lumen Workspace",
+                "category": "Commercial",
+                "ratio": "aspect-[4/5]",
+                "image": {
+                  "src": "/img3.jpg",
+                  "alt": "Lumen Workspace - Commercial interior"
+                }
+              },
+              {
+                "id": "marigold-villa",
+                "title": "Marigold Villa",
+                "category": "Residential",
+                "ratio": "aspect-square",
+                "image": {
+                  "src": "/img4.jpg",
+                  "alt": "Marigold Villa - Residential interior"
+                }
+              },
+              {
+                "id": "soft-sand-bedroom",
+                "title": "Soft Sand Bedroom",
+                "category": "E-Design",
+                "ratio": "aspect-[4/5]",
+                "image": {
+                  "src": "/img5.jpg",
+                  "alt": "Soft Sand Bedroom - E-Design interior"
+                }
+              },
+              {
+                "id": "the-linen-store",
+                "title": "The Linen Store",
+                "category": "Commercial",
+                "ratio": "aspect-[4/3]",
+                "image": {
+                  "src": "/img6.jpg",
+                  "alt": "The Linen Store - Commercial interior"
+                }
+              },
+              {
+                "id": "cedar-court-home",
+                "title": "Cedar Court Home",
+                "category": "Residential",
+                "ratio": "aspect-[4/5]",
+                "image": {
+                  "src": "/img7.jpg",
+                  "alt": "Cedar Court Home - Residential interior"
+                }
+              },
+              {
+                "id": "olive-living-concept",
+                "title": "Olive Living Concept",
+                "category": "E-Design",
+                "ratio": "aspect-square",
+                "image": {
+                  "src": "/img8.jpg",
+                  "alt": "Olive Living Concept - E-Design interior"
+                }
+              },
+              {
+                "id": "brightside-studio",
+                "title": "Brightside Studio",
+                "category": "Commercial",
+                "ratio": "aspect-[4/3]",
+                "image": {
+                  "src": "/img9.jpg",
+                  "alt": "Brightside Studio - Commercial interior"
+                }
+              },
+              {
+                "id": "terrace-loft",
+                "title": "Terrace Loft",
+                "category": "Residential",
+                "ratio": "aspect-[4/5]",
+                "image": {
+                  "src": "/img10.jpg",
+                  "alt": "Terrace Loft - Residential interior"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "InterioNestTeam1": {
+            "titleLines": [
+              "The people behind",
+              "every design"
+            ],
+            "description": "A small, hands-on team of architects, designers and site experts who work closely with you at every stage of your project.",
+            "members": [
+              {
+                "id": "aarav-mehta",
+                "name": "Aarav Mehta",
+                "role": "Founder & Principal Architect",
+                "bio": "Leads every project from first sketch to handover, with 12+ years in residential and commercial design.",
+                "image": {
+                  "src": "/team1.jpg",
+                  "alt": "Aarav Mehta, Founder & Principal Architect"
+                },
+                "socials": [
+                  {
+                    "id": "linkedin",
+                    "label": "LinkedIn",
+                    "href": "https://www.linkedin.com",
+                    "icon": "FaLinkedinIn"
+                  },
+                  {
+                    "id": "instagram",
+                    "label": "Instagram",
+                    "href": "https://www.instagram.com",
+                    "icon": "FaInstagram"
+                  },
+                  {
+                    "id": "behance",
+                    "label": "Behance",
+                    "href": "https://www.behance.net",
+                    "icon": "FaBehance"
+                  }
+                ]
+              },
+              {
+                "id": "riya-kapoor",
+                "name": "Riya Kapoor",
+                "role": "Head of Interior Design",
+                "bio": "Turns client stories into calm, layered spaces with a sharp eye for colour, light and material.",
+                "image": {
+                  "src": "/team2.jpg",
+                  "alt": "Riya Kapoor, Head of Interior Design"
+                },
+                "socials": [
+                  {
+                    "id": "linkedin",
+                    "label": "LinkedIn",
+                    "href": "https://www.linkedin.com",
+                    "icon": "FaLinkedinIn"
+                  },
+                  {
+                    "id": "instagram",
+                    "label": "Instagram",
+                    "href": "https://www.instagram.com",
+                    "icon": "FaInstagram"
+                  },
+                  {
+                    "id": "behance",
+                    "label": "Behance",
+                    "href": "https://www.behance.net",
+                    "icon": "FaBehance"
+                  }
+                ]
+              },
+              {
+                "id": "kabir-singh",
+                "name": "Kabir Singh",
+                "role": "Project Manager",
+                "bio": "Keeps timelines, budgets and site teams aligned so every home is delivered as promised.",
+                "image": {
+                  "src": "/team3.jpg",
+                  "alt": "Kabir Singh, Project Manager"
+                },
+                "socials": [
+                  {
+                    "id": "linkedin",
+                    "label": "LinkedIn",
+                    "href": "https://www.linkedin.com",
+                    "icon": "FaLinkedinIn"
+                  },
+                  {
+                    "id": "instagram",
+                    "label": "Instagram",
+                    "href": "https://www.instagram.com",
+                    "icon": "FaInstagram"
+                  },
+                  {
+                    "id": "behance",
+                    "label": "Behance",
+                    "href": "https://www.behance.net",
+                    "icon": "FaBehance"
+                  }
+                ]
+              },
+              {
+                "id": "naina-verma",
+                "name": "Naina Verma",
+                "role": "3D Visualiser",
+                "bio": "Builds realistic 3D walkthroughs so you can see and approve your home before work begins.",
+                "image": {
+                  "src": "/team4.jpg",
+                  "alt": "Naina Verma, 3D Visualiser"
+                },
+                "socials": [
+                  {
+                    "id": "linkedin",
+                    "label": "LinkedIn",
+                    "href": "https://www.linkedin.com",
+                    "icon": "FaLinkedinIn"
+                  },
+                  {
+                    "id": "instagram",
+                    "label": "Instagram",
+                    "href": "https://www.instagram.com",
+                    "icon": "FaInstagram"
+                  },
+                  {
+                    "id": "behance",
+                    "label": "Behance",
+                    "href": "https://www.behance.net",
+                    "icon": "FaBehance"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "InterioNestTestimonial1": {
+            "eyebrow": "Clients love us",
+            "title": "What our clients say",
+            "prevLabel": "Previous testimonial",
+            "nextLabel": "Next testimonial",
+            "items": [
+              {
+                "id": "ananya-kapoor",
+                "quote": "From the initial concepts to the final finishing touches, every stage was handled with care. The result is timeless, functional and truly reflects our lifestyle.",
+                "name": "Ananya Kapoor",
+                "role": "Client, Mumbai, India",
+                "avatar": {
+                  "src": "/team1.jpg",
+                  "alt": "Ananya Kapoor"
+                },
+                "image": {
+                  "src": "/img11.jpg",
+                  "alt": "Project of Ananya Kapoor"
+                }
+              },
+              {
+                "id": "rohan-malhotra",
+                "quote": "The team understood our brief on the very first meeting. Deadlines were met, the budget stayed on track and our office now feels calm, bright and productive.",
+                "name": "Rohan Malhotra",
+                "role": "Client, Delhi, India",
+                "avatar": {
+                  "src": "/team2.jpg",
+                  "alt": "Rohan Malhotra"
+                },
+                "image": {
+                  "src": "/img12.jpg",
+                  "alt": "Project of Rohan Malhotra"
+                }
+              },
+              {
+                "id": "meera-iyer",
+                "quote": "We were nervous about renovating while living abroad, but the regular updates and 3D walkthroughs made it easy. Coming home to the finished space was magical.",
+                "name": "Meera Iyer",
+                "role": "Client, Bengaluru, India",
+                "avatar": {
+                  "src": "/team3.jpg",
+                  "alt": "Meera Iyer"
+                },
+                "image": {
+                  "src": "/img1.jpg",
+                  "alt": "Project of Meera Iyer"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "InterioNestContact1": {
+            "bgImage": {
+              "src": "/img2.jpg",
+              "alt": ""
+            },
+            "title": "Ready to transform your space into something special?",
+            "paragraphs": [
+              "Your dream home or ideal business space starts with the right design approach. Whether you are planning a new residential interior, renovating your existing property or designing a commercial space, InterioNest is here to help you take the next step.",
+              "With over 12 years of experience and 350+ completed projects, our team focuses on understanding your vision and creating interiors that bring together functionality, comfort and aesthetics."
+            ],
+            "contactInfo": [
+              {
+                "id": "phone",
+                "icon": "LuPhone",
+                "text": "+1 0000000000, +1 000000000"
+              },
+              {
+                "id": "email",
+                "icon": "LuMail",
+                "text": "dummy@xyz.com"
+              },
+              {
+                "id": "address",
+                "icon": "LuMapPin",
+                "text": "101, Design Square, Near City Mall, New York - 000000, USA."
+              }
+            ],
+            "fields": [
+              {
+                "id": "name",
+                "name": "name",
+                "label": "Name",
+                "type": "text",
+                "placeholder": "Name",
+                "required": true
+              },
+              {
+                "id": "email",
+                "name": "email",
+                "label": "Email",
+                "type": "email",
+                "placeholder": "Email",
+                "required": true
+              },
+              {
+                "id": "phone",
+                "name": "phone",
+                "label": "Phone",
+                "type": "tel",
+                "placeholder": "Phone",
+                "required": true
+              },
+              {
+                "id": "subject",
+                "name": "subject",
+                "label": "Subject",
+                "type": "text",
+                "placeholder": "Subject",
+                "required": true
+              },
+              {
+                "id": "message",
+                "name": "message",
+                "label": "Message",
+                "type": "textarea",
+                "placeholder": "Message",
+                "required": true
+              }
+            ],
+            "buttonLabel": "Send",
+            "successMessage": "Thank you! We will get back to you shortly."
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "InterioNestFooter1": {
+            "logo": {
+              "src": "/logo.png",
+              "alt": "InterioNest"
+            },
+            "taglineLine1": "We’ll turn your house",
+            "taglineHighlight": "into a home you love",
+            "addressLabel": "Address",
+            "addressLines": [
+              "101, Design Square,",
+              "Near City Mall, Your City,",
+              "State, USA – 000000 "
+            ],
+            "emailLabel": "Email Us",
+            "email": "dummy@xyz.com",
+            "emailHref": "mailto:dummy@xyz.com",
+            "phoneLabel": "Call Us",
+            "phone": "+1 0000000000",
+            "phoneHref": "tel:+1 0000000000",
+            "socials": [
+              {
+                "id": "facebook",
+                "icon": "FaFacebookF",
+                "label": "Facebook",
+                "href": "https://www.facebook.com"
+              },
+              {
+                "id": "instagram",
+                "icon": "FaInstagram",
+                "label": "Instagram",
+                "href": "https://www.instagram.com"
+              },
+              {
+                "id": "youtube",
+                "icon": "FaYoutube",
+                "label": "YouTube",
+                "href": "https://www.youtube.com"
+              },
+              {
+                "id": "linkedin",
+                "icon": "FaLinkedinIn",
+                "label": "LinkedIn",
+                "href": "https://www.linkedin.com"
+              }
+            ],
+            "copyrightBrand": "",
+            "copyrightSuffix": "All Rights Reserved. Powered by",
+            "poweredByName": "Lestow",
+            "poweredByHref": "https://lestow.com"
+          }
+        }
+      }
+    }
+  }
+}
