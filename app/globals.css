@@ -17,13 +17,6 @@
   --font-body: var(--font-jost), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 100px;
