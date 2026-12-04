@@ -110,7 +110,7 @@
               "We design homes",
               "you love coming back to"
             ],
-            "description": "InterioNest is an interior design and architecture studio that turns ideas into living spaces. We listen first, plan carefully, and build with craftsmen we trust, so the final home feels like you, not like a catalogue.",
+            "description": "InterioNest is an interior design and architecture studio that turns ideas into living spaces. We listen first, plan carefully, and build with craftsmen we trust.",
             "features": [
               {
                 "id": "space-planning",
@@ -177,7 +177,7 @@
                 "id": "residential-interior",
                 "icon": "PiHouseLine",
                 "title": "Residential Interior Design",
-                "text": "Your home should reflect your personality, lifestyle and everyday needs. Our residential interior design services focus on creating comfortable, organised and visually appealing living spaces...",
+                "text": "Your home should reflect your personality, lifestyle and everyday needs. Our residential interior design services focus on creating comfortable, organised.",
                 "image": {
                   "src": "/img6.jpg",
                   "alt": ""
@@ -187,7 +187,7 @@
                 "id": "commercial-interior",
                 "icon": "PiBuildings",
                 "title": "Commercial Interior Design",
-                "text": "A well-designed commercial space can improve functionality, create a positive impression and support your business activities. InterioNest provides commercial interior design solutions...",
+                "text": "A well-designed commercial space can improve functionality, create a positive impression and support your business activities. InterioNest provides commercia.",
                 "image": {
                   "src": "/img7.jpg",
                   "alt": ""
@@ -197,7 +197,7 @@
                 "id": "modular-kitchen",
                 "icon": "PiCookingPot",
                 "title": "Modular Kitchen & Wardrobes",
-                "text": "Kitchens and storage work hardest in a home. We design modular kitchens and wardrobes that are practical to use, easy to maintain and finished with durable, good-looking materials...",
+                "text": "Kitchens and storage work hardest in a home. We design modular kitchens and wardrobes that are practical to use, easy to maintain and finished with .",
                 "image": {
                   "src": "/img8.jpg",
                   "alt": ""
@@ -207,7 +207,7 @@
                 "id": "architecture-planning",
                 "icon": "PiPencilRuler",
                 "title": "Architecture & Planning",
-                "text": "Good interiors begin with good planning. From layout changes to complete building plans, our architecture services shape spaces that are functional, well lit and built to last...",
+                "text": "Good interiors begin with good planning. From layout changes to complete building plans, our architecture services shape spaces that are functional, well.",
                 "image": {
                   "src": "/img9.jpg",
                   "alt": ""
@@ -217,7 +217,7 @@
                 "id": "home-renovation",
                 "icon": "PiPaintRoller",
                 "title": "Home Renovation",
-                "text": "Tired of a space that no longer fits you? We refresh and remodel existing homes with new layouts, finishes and lighting, while keeping the work clean, on time and on budget...",
+                "text": "Tired of a space that no longer fits you? We refresh and remodel existing homes with new layouts, finishes and lighting, while keeping the work clean.",
                 "image": {
                   "src": "/img10.jpg",
                   "alt": ""
@@ -227,7 +227,7 @@
                 "id": "luxury-villa",
                 "icon": "PiArmchair",
                 "title": "Luxury Villa Interiors",
-                "text": "Large homes deserve a single, connected design story. We plan every room, material and detail of villas so the whole house feels refined, warm and effortlessly cohesive...",
+                "text": "Large homes deserve a single, connected design story. We plan every room, material and detail of villas so the whole house feels refined.",
                 "image": {
                   "src": "/img11.jpg",
                   "alt": ""
@@ -237,7 +237,7 @@
                 "id": "retail-showroom",
                 "icon": "PiStorefront",
                 "title": "Retail & Showroom Design",
-                "text": "Your store is your brand in three dimensions. We design retail spaces and showrooms that guide customers naturally, show your products well and are simple to maintain...",
+                "text": "Your store is your brand in three dimensions. We design retail spaces and showrooms that guide customers naturally, show your products.",
                 "image": {
                   "src": "/img12.jpg",
                   "alt": ""
@@ -247,7 +247,7 @@
                 "id": "bedroom-living",
                 "icon": "PiBed",
                 "title": "Bedroom & Living Spaces",
-                "text": "The rooms you use every day should feel calm and complete. We design bedrooms and living areas with the right storage, soft lighting and furniture that suits your routine...",
+                "text": "The rooms you use every day should feel calm and complete. We design bedrooms and living areas with the right storage, soft lighting and furniture that suits your routine.",
                 "image": {
                   "src": "/img1.jpg",
                   "alt": ""
@@ -263,8 +263,8 @@
             "watermark": "Projects",
             "title": "Interior design projects",
             "paragraphs": [
-              "Every project has its own requirements, design direction and challenges. At InterioNest, we focus on understanding your needs before developing a suitable design approach.",
-              "Explore our portfolio to see how we approach different residential, commercial and hospitality interiors, from thoughtful layouts to carefully selected finishes."
+              "Every project has its own requirements, design direction and challenges. At InterioNest, we focus on understanding your design approach."
+             
             ],
             "filters": [
               "All",

@@ -121,7 +121,7 @@ export default function Services() {
                       {service.title}
                     </h3>
 
-                    <p className="font-body mt-4 text-sm leading-relaxed text-[#5C524A] lg:text-[13px] xl:text-sm transition-colors duration-500 group-hover:text-white group-focus-within:text-white">
+                    <p className="font-body mt-4 text-sm leading-relaxed text-[#5C524A] lg:text-[16px]  transition-colors duration-500 group-hover:text-white group-focus-within:text-white">
                       {service.text}
                     </p>
                   </div>

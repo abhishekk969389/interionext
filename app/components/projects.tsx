@@ -35,7 +35,7 @@ export default function Projects() {
           </FadeIn>
 
           <FadeIn delay={0.1}>
-            <div className="font-body relative mx-auto mt-6 max-w-[860px] space-y-2 text-[15px] leading-relaxed text-[#5C524A] sm:text-base">
+            <div className="font-body relative mx-auto mt-6 max-w-[560px] text-[15px] leading-relaxed text-[#5C524A] sm:text-base md:text-[18px]">
               {data.paragraphs.map((paragraph, i) => (
                 <p key={i}>{paragraph}</p>
               ))}

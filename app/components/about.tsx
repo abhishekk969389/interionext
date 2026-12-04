@@ -68,7 +68,7 @@ export default function About() {
               </FadeIn>
 
               <FadeIn delay={0.1}>
-                <p className="font-body mt-5 max-w-[560px] text-[15px] leading-relaxed text-[#5C524A] sm:mt-6 sm:text-base">
+                <p className="font-body mt-5 max-w-[560px]  text-[15px] leading-relaxed text-[#5C524A] sm:text-base md:text-[18px]">
                   {data.description}
                 </p>
               </FadeIn>
@@ -106,7 +106,7 @@ export default function About() {
                       <dt className="font-heading text-3xl font-semibold text-[#2B2420] sm:text-4xl">
                         <CountUp value={s.value} />
                       </dt>
-                      <dd className="font-body mt-1 text-xs text-[#5C524A]">{s.label}</dd>
+                      <dd className="font-body mt-1 text-sm md:text-[15px] text-[#5C524A]">{s.label}</dd>
                     </div>
                   </FadeIn>
                 ))}

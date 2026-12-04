@@ -25,7 +25,7 @@ export default function Team() {
             </h2>
           </FadeIn>
           <FadeIn delay={0.1}>
-            <p className="font-body max-w-[560px] text-[15px] leading-relaxed text-[#5C524A] sm:text-base">
+            <p className="font-body max-w-[560px] max-w-[560px] text-[15px] leading-relaxed text-[#5C524A] sm:text-base md:text-[18px]">
               {data.description}
             </p>
           </FadeIn>
@@ -69,8 +69,8 @@ export default function Team() {
                 <h3 className="font-heading text-xl font-semibold text-[#2B2420] sm:text-2xl lg:text-xl xl:text-2xl">
                   {member.name}
                 </h3>
-                <p className="font-body mt-1 text-sm font-medium text-[#B98A4A]">{member.role}</p>
-                <p className="font-body mt-3 text-sm leading-relaxed text-[#5C524A] lg:text-[13px] xl:text-sm">
+                <p className="font-body mt-1 text-sm md:text-sm lg:text-base font-medium text-[#B98A4A]">{member.role}</p>
+                <p className="font-body mt-3 text-sm leading-relaxed text-[#5C524A] md:text-sm lg:text-[14px]">
                   {member.bio}
                 </p>
               </div>

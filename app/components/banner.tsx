@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { site } from "@/data/index";
@@ -15,34 +15,21 @@ export default function Banner() {
   const slideMs = data?.slideIntervalMs ?? 5000;
   const transitionMs = data?.transitionMs ?? 1000;
 
-  // Last me first slide ka clone, taki loop smooth lage (jump na dikhe)
-  const track = slides.length > 0 ? [...slides, slides[0]] : [];
-  const [index, setIndex] = useState(0);
-  const [animate, setAnimate] = useState(true);
+  const [active, setActive] = useState(0);
   const [videoOpen, setVideoOpen] = useState(false);
-  const timer = useRef<ReturnType<typeof setInterval> | null>(null);
 
-  // Auto slide
+  // Auto crossfade 
   useEffect(() => {
     if (videoOpen || slides.length === 0) return;
-    timer.current = setInterval(() => {
-      setAnimate(true);
-      setIndex((i) => i + 1);
-    }, slideMs);
-    return () => {
-      if (timer.current) clearInterval(timer.current);
-    };
-  }, [videoOpen, slides.length, slideMs]);
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
 
-  // Clone slide pe pahunchne ke baad bina animation ke pehli slide pe reset
-  useEffect(() => {
-    if (index !== slides.length || slides.length === 0) return;
-    const t = setTimeout(() => {
-      setAnimate(false);
-      setIndex(0);
-    }, transitionMs);
-    return () => clearTimeout(t);
-  }, [index, slides.length, transitionMs]);
+    const timer = setInterval(() => {
+      setActive((i) => (i + 1) % slides.length);
+    }, slideMs);
+
+    return () => clearInterval(timer);
+  }, [videoOpen, slides.length, slideMs]);
 
   // Modal: Esc se close + body scroll lock
   useEffect(() => {
@@ -63,27 +50,20 @@ export default function Banner() {
 
   return (
     <section className="relative h-[560px] w-full overflow-hidden bg-neutral-900 sm:h-[640px] lg:h-[100vh] lg:max-h-[760px] lg:min-h-[620px]">
-      {/* Sliding images */}
-      <div
-        className={`flex h-full ${animate ? "transition-transform ease-in-out" : ""}`}
-        style={{
-          transform: `translateX(-${index * 100}%)`,
-          transitionDuration: `${transitionMs}ms`,
-        }}
-      >
-        {track.map((slide, i) => (
-          <div key={i} className="relative h-full w-full shrink-0">
-            <Image
-              src={slide.src}
-              alt={slide.alt}
-              fill
-              priority={i === 0}
-              sizes="100vw"
-              className="object-cover"
-            />
-          </div>
-        ))}
-      </div>
+      {/* Background slides (crossfade) */}
+      {slides.map((slide, i) => (
+        <Image
+          key={i}
+          src={slide.src}
+          alt={slide.alt}
+          fill
+          priority={i === 0}
+          sizes="100vw"
+          className={`object-cover transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${
+            i === active ? "opacity-100" : "opacity-0"
+          }`}
+        />
+      ))}
 
       {/* Dark overlay */}
       <div className="absolute inset-0 bg-black/45" />
