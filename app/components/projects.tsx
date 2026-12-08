@@ -29,6 +29,13 @@ export default function Projects() {
           </span>
 
           <FadeIn>
+            <div className="relative mb-4 flex items-center justify-center gap-4">
+              <span className="h-px w-16 bg-[#B98A4A]" />
+              <span className="font-body text-xs font-medium uppercase tracking-[0.2em] text-[#B98A4A] lg:text-sm">
+                {data.eyebrow}
+              </span>
+              <span className="h-px w-16 bg-[#B98A4A]" />
+            </div>
             <h2 className="font-heading relative text-3xl font-semibold uppercase leading-[1.15] tracking-wide text-[#2B2420] sm:text-4xl xl:text-5xl">
               {data.title}
             </h2>
@@ -43,19 +50,34 @@ export default function Projects() {
           </FadeIn>
         </div>
 
-        {/* Filter tabs */}
-        <FadeIn delay={0.15} className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 sm:mt-12 sm:gap-x-10">
+        {/* Mobile filter dropdown */}
+        <FadeIn delay={0.15} className="mt-10 sm:hidden">
+          <select
+            aria-label="Filter projects by category"
+            value={active}
+            onChange={(e) => setActive(e.target.value)}
+            className="font-body w-full border border-[#2B2420]/20 bg-white px-4 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-[#2B2420] focus:border-[#B98A4A] focus:outline-none"
+          >
+            {data.filters.map((f) => (
+              <option key={f} value={f}>
+                {f}
+              </option>
+            ))}
+          </select>
+        </FadeIn>
+
+        {/* Desktop filter tabs */}
+        <FadeIn delay={0.15} className="mt-10 hidden flex-wrap items-center justify-center gap-x-6 gap-y-3 sm:mt-12 sm:flex sm:gap-x-10">
           {data.filters.map((f) => (
             <button
               key={f}
               type="button"
               aria-pressed={active === f}
               onClick={() => setActive(f)}
-              className={`font-body cursor-pointer border-b-2 pb-1 text-[13px] font-semibold uppercase tracking-[0.15em] transition-colors sm:text-sm ${
-                active === f
-                  ? "border-[#B98A4A] text-[#B98A4A]"
-                  : "border-transparent text-[#2B2420] hover:text-[#B98A4A]"
-              }`}
+              className={`font-body cursor-pointer border-b-2 pb-1 text-[13px] font-semibold uppercase tracking-[0.15em] transition-colors sm:text-sm ${active === f
+                ? "border-[#B98A4A] text-[#B98A4A]"
+                : "border-transparent text-[#2B2420] hover:text-[#B98A4A]"
+                }`}
             >
               {f}
             </button>

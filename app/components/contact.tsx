@@ -88,6 +88,12 @@ export default function Contact() {
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-14 xl:gap-20">
           {/* Left content */}
           <div>
+            <FadeIn className="mb-4 flex items-center gap-4">
+              <span className="font-body text-xs font-medium uppercase tracking-[0.2em] text-[#D4A96A] lg:text-sm">
+                {data.eyebrow}
+              </span>
+              <span className="h-px w-16 bg-[#D4A96A]" />
+            </FadeIn>
             <FadeIn>
               <h2 className="font-heading text-3xl font-semibold uppercase leading-[1.15] tracking-wide text-white sm:text-4xl xl:text-5xl">
                 {data.title}
@@ -112,7 +118,28 @@ export default function Contact() {
                         <Icon />
                       </span>
                       <span className="font-body pt-1.5 text-sm leading-relaxed text-white/90 transition-colors duration-300 group-hover:text-white sm:text-[15px]">
-                        {item.text}
+                        {item.id === "email" ? (
+                          <a
+                            href={`mailto:${item.text.trim()}`}
+                            className="transition-colors hover:text-[#D4A96A]"
+                          >
+                            {item.text}
+                          </a>
+                        ) : item.id === "phone" ? (
+                          item.text.split(",").map((num, idx) => (
+                            <span key={idx}>
+                              {idx > 0 && ", "}
+                              <a
+                                href={`tel:${num.trim().replace(/[^+\d]/g, "")}`}
+                                className="transition-colors hover:text-[#D4A96A]"
+                              >
+                                {num.trim()}
+                              </a>
+                            </span>
+                          ))
+                        ) : (
+                          item.text
+                        )}
                       </span>
                     </FadeIn>
                   </li>
@@ -124,9 +151,8 @@ export default function Contact() {
           {/* Form - right se smooth slide-in */}
           <div
             ref={formRef}
-            className={`bg-white p-6 shadow-2xl transition-all duration-1000 ease-out sm:p-10 motion-reduce:translate-x-0 motion-reduce:opacity-100 motion-reduce:transition-none ${
-              shown ? "translate-x-0 opacity-100" : "translate-x-24 opacity-0 sm:translate-x-40"
-            }`}
+            className={`bg-white p-6 shadow-2xl transition-all duration-1000 ease-out sm:p-10 motion-reduce:translate-x-0 motion-reduce:opacity-100 motion-reduce:transition-none ${shown ? "translate-x-0 opacity-100" : "translate-x-24 opacity-0 sm:translate-x-40"
+              }`}
           >
             <form onSubmit={handleSubmit} className="space-y-4">
               <div className="grid gap-4 sm:grid-cols-2">
@@ -189,9 +215,8 @@ export default function Contact() {
 
               <p
                 role="status"
-                className={`font-body flex items-center gap-2 text-sm text-green-700 transition-opacity ${
-                  sent ? "opacity-100" : "opacity-0"
-                }`}
+                className={`font-body flex items-center gap-2 text-sm text-green-700 transition-opacity ${sent ? "opacity-100" : "opacity-0"
+                  }`}
               >
                 <CheckIcon className="text-lg" />
                 {data.successMessage}

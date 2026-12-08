@@ -28,7 +28,7 @@ export default function Testimonials() {
           {/* Left content */}
           <div className="flex flex-col">
             <FadeIn className="flex items-center gap-4">
-              <span className="font-body text-xs font-medium uppercase tracking-[0.2em] text-[#B98A4A]">
+              <span className="font-body text-xs font-medium uppercase tracking-[0.2em] text-[#B98A4A] lg:text-sm">
                 {data.eyebrow}
               </span>
               <span className="h-px w-16 bg-[#B98A4A]" />
@@ -46,9 +46,8 @@ export default function Testimonials() {
                 <div
                   key={t.id}
                   aria-hidden={active !== i}
-                  className={`col-start-1 row-start-1 flex flex-col justify-between gap-10 transition-opacity duration-700 ${
-                    active === i ? "opacity-100" : "pointer-events-none opacity-0"
-                  }`}
+                  className={`col-start-1 row-start-1 flex flex-col justify-between gap-10 transition-opacity duration-700 ${active === i ? "opacity-100" : "pointer-events-none opacity-0"
+                    }`}
                 >
                   <blockquote className="font-heading max-w-[620px] text-xl leading-relaxed text-[#2B2420] sm:text-2xl">
                     “{t.quote}”
@@ -86,9 +85,8 @@ export default function Testimonials() {
                     aria-selected={active === i}
                     aria-label={`Show testimonial ${i + 1}`}
                     onClick={() => setActive(i)}
-                    className={`h-1 transition-all duration-500 ${
-                      active === i ? "w-10 bg-[#2B2420]" : "w-5 bg-[#2B2420]/20 hover:bg-[#B98A4A]"
-                    }`}
+                    className={`h-1 transition-all duration-500 ${active === i ? "w-10 bg-[#2B2420]" : "w-5 bg-[#2B2420]/20 hover:bg-[#B98A4A]"
+                      }`}
                   />
                 ))}
               </div>
@@ -123,9 +121,8 @@ export default function Testimonials() {
                 alt={t.image.alt}
                 fill
                 sizes="(min-width: 1024px) 50vw, 100vw"
-                className={`object-cover transition-opacity duration-1000 ${
-                  active === i ? "opacity-100" : "opacity-0"
-                }`}
+                className={`object-cover transition-opacity duration-1000 ${active === i ? "opacity-100" : "opacity-0"
+                  }`}
               />
             ))}
 

@@ -158,7 +158,8 @@
                 "value": "150+",
                 "label": "Interior completed"
               }
-            ]
+            ],
+            "eyebrow": "About"
           }
         }
       },
@@ -253,7 +254,8 @@
                   "alt": ""
                 }
               }
-            ]
+            ],
+            "eyebrow": "Services"
           }
         }
       },
@@ -264,7 +266,6 @@
             "title": "Interior design projects",
             "paragraphs": [
               "Every project has its own requirements, design direction and challenges. At InterioNest, we focus on understanding your design approach."
-             
             ],
             "filters": [
               "All",
@@ -363,7 +364,8 @@
                   "alt": "Terrace Loft - Residential interior"
                 }
               }
-            ]
+            ],
+            "eyebrow": "Projects"
           }
         }
       },
@@ -496,7 +498,8 @@
                   }
                 ]
               }
-            ]
+            ],
+            "eyebrow": "Team"
           }
         }
       },
@@ -575,7 +578,7 @@
               {
                 "id": "email",
                 "icon": "LuMail",
-                "text": "dummy@xyz.com"
+                "text": "info@xyz.com"
               },
               {
                 "id": "address",
@@ -626,7 +629,8 @@
               }
             ],
             "buttonLabel": "Send",
-            "successMessage": "Thank you! We will get back to you shortly."
+            "successMessage": "Thank you! We will get back to you shortly.",
+            "eyebrow": "Contact"
           }
         }
       },

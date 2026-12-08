@@ -56,6 +56,12 @@ export default function About() {
           {/* Content */}
           <div className="flex flex-col justify-between">
             <div>
+              <FadeIn className="mb-4 flex items-center gap-4">
+                <span className="font-body text-xs font-medium uppercase tracking-[0.2em] text-[#B98A4A] lg:text-sm">
+                  {data.eyebrow}
+                </span>
+                <span className="h-px w-16 bg-[#B98A4A]" />
+              </FadeIn>
               <FadeIn>
                 <h2 className="font-heading text-3xl font-semibold uppercase leading-[1.15] tracking-wide text-[#2B2420] sm:text-4xl xl:text-5xl">
                   {data.titleLines.map((line, i) => (

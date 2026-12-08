@@ -30,13 +30,13 @@ export default function Footer() {
             <Link
               href="/"
               onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-              className="relative block h-14 w-[200px] sm:h-16 md:h-20 lg:h-24 sm:w-[230px]"
+              className="relative block h-18 w-[200px] sm:h-20 sm:w-[230px] md:h-22 lg:h-22 xl:h-24"
             >
               <Image
                 src={data.logo.src}
                 alt={data.logo.alt}
                 fill
-                sizes="240px"
+                sizes="230px"
                 className="object-contain object-left"
               />
             </Link>
